@@ -39,7 +39,7 @@ A fully typed **Task Management Application** built with **React** and **TypeScr
 
 ---
 
-## **Getting Started**### 
+## **Getting Started** 
 **1. Clone Repository**
 ```bash
 git clone <your-repo-url>
